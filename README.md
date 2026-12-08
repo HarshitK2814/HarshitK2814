@@ -1,29 +1,35 @@
 # Harshit Kumar
 
-I work on systematic trading and empirical finance. My recent projects reconstruct investment strategies from public filings and test them with public data.
+**Quantitative research · Financial modelling · Machine learning**
 
-## Recent research
+I study systematic strategies and financial risk, building research tools to test ideas against data. My work spans derivatives, factor models, forecasting and trading infrastructure—with an emphasis on assumptions, validation and reproducibility.
 
-### [Collars Under the Microscope](https://github.com/HarshitK2814/collars-under-the-microscope)
+[LinkedIn](https://www.linkedin.com/in/harshit--kumar28) · [Google Scholar](https://scholar.google.com/citations?user=x2c7wAIAAAAJ&hl=en) · [Kaggle](https://www.kaggle.com/harshitsama)
 
-I reconstructed an S&P 500 put-spread collar from fund filings. In the locked 2020–23 test, changing only the quarterly reset day produced annual returns from **3.4% to 10.7%**. A three-tranche ladder reduced that variation.
+## Contribution calendar
 
-[![Historical collar returns for different reset days](https://raw.githubusercontent.com/HarshitK2814/collars-under-the-microscope/main/results/figures/fan_test.png)](https://github.com/HarshitK2814/collars-under-the-microscope)
+[![GitHub contribution calendar for Harshit Kumar](https://ghchart.rshah.org/0070C0/HarshitK2814)](https://github.com/HarshitK2814)
 
-### [Do the Odds Hold?](https://github.com/HarshitK2814/do-the-odds-hold)
+## Featured research
 
-A pre-registered study of Kalshi prices, using **3,170 markets across 981 events** in the seven-day test. The calibration slope was **0.87** (95% CI 0.78–0.96). There was no evidence that contracts below 15 cents were overpriced at that horizon.
-
-[![Kalshi calibration at the seven-day horizon](https://raw.githubusercontent.com/HarshitK2814/do-the-odds-hold/main/results/milestone_a/fig_reliability_test_7d.png)](https://github.com/HarshitK2814/do-the-odds-hold/blob/main/research/results_milestone_a.md)
-
-## Other studies
-
-| Study | What I investigated |
+| Project | Research question and methods |
 | :--- | :--- |
-| [Riding Every Horizon](https://github.com/HarshitK2814/riding-every-horizon) | Trend following across futures markets, crisis performance, and a TimesFM extension. [Run the backtest in your browser.](https://harshitk2814.github.io/riding-every-horizon/) |
-| [ML Signals, Costs and Capacity](https://github.com/HarshitK2814/Machine-Learning-for-Alpha-Signal-Combination-and-Portfolio-Construction) | How costs, participation limits and tax affect stock signals in Germany, India and Japan. At a $1bn mandate, the executable decile portfolios had negative net Sharpe ratios in all three markets. |
-| [Who Is Your Peer?](https://github.com/HarshitK2814/who-is-your-peer) | Stock selection from 15 characteristics in point-in-time filings. Best portfolio: net Sharpe 0.68 (95% CI −0.31 to 1.67), not statistically significant. |
-| [Hedge or Not?](https://github.com/HarshitK2814/hedge-or-not) | A currency-hedging rule reconstructed from a prospectus, with 0.92 correlation to the live fund. |
-| [Seven Engines](https://github.com/HarshitK2814/seven-engines) | Seven futures styles reconstructed from a 10-K, testing the claim of uncorrelated returns after costs. |
+| [Crypto Perpetual Futures](https://github.com/HarshitK2814/crypto-perp-hft-strategy) | Systematic crypto futures research using funding, open interest and order-book data; walk-forward simulations include trading costs. The reported deflated Sharpe is not statistically significant. |
+| [Collars Under the Microscope](https://github.com/HarshitK2814/collars-under-the-microscope) | Reconstructs an S&P 500 put-spread collar and studies reset-timing sensitivity. Call strikes were compared with 28 quarters of disclosed holdings; historical results are model-based simulations. |
+| [Who Is Your Peer?](https://github.com/HarshitK2814/who-is-your-peer) | Compares stock selection within industries with industry-allocation effects, using 15 characteristics and four peer definitions. Historical performance requires revalidation after a timing and accounting audit. |
+| [Do the Odds Hold?](https://github.com/HarshitK2814/do-the-odds-hold) | Pre-registered prediction-market calibration and longshot-bias study across 3,170 held-out markets and 981 events. |
+| [Volatility Forecasting and Tail Risk](https://github.com/HarshitK2814/Forecasting-Models---GARCH-Family) | Studies volatility forecasting and tail-risk calibration across global equity markets. |
+| [TradeVed: Backtester and Risk Analytics](https://github.com/HarshitK2814/Backtester-and-Risk-Analytics) | Python and FastAPI platform for strategy backtesting, scenario analysis and portfolio risk metrics across multiple markets. |
 
-I publish the assumptions, code and failed tests alongside the results. Historical simulations and paper trading are separate from real-money performance.
+## More studies
+
+- [Riding Every Horizon](https://github.com/HarshitK2814/riding-every-horizon) — multi-horizon futures trend following and a TimesFM extension; see the repository's rigor audit for limitations.
+- [ML Signals, Costs and Capacity](https://github.com/HarshitK2814/Machine-Learning-for-Alpha-Signal-Combination-and-Portfolio-Construction) — tests signal combination, costs and capacity across equity markets.
+- [Hedge or Not?](https://github.com/HarshitK2814/hedge-or-not) — research on dynamic currency hedging and benchmark comparisons.
+- [Seven Engines](https://github.com/HarshitK2814/seven-engines) — research into seven systematic futures styles and their correlations after modelled costs.
+
+## Research and tools
+
+Published research includes financial anomaly detection in IEEE CSNT and IEEE MPCON and explainable air-quality forecasting in Springer SmartCom. My toolkit includes Python, SQL, C++, NumPy, pandas, scikit-learn, PyTorch and FastAPI.
+
+I aim to document assumptions, uncertainty and failed tests alongside results. Historical backtests and paper trading are simulated; they are not real-money performance.
